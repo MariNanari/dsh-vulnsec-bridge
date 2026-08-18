@@ -1,0 +1,5 @@
+# dsh-vulnsec-bridge 组合包补丁：把 VulnClaw + DeepSec 工具链插入 profile。
+- insert:
+    - id: vulnsec-bridge
+      name: dsh-vulnsec-bridge
+      config: {}
